@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://track-it-production-555ae66e.up.railway.app/api/:path*"
+    }
+  ]
+}
